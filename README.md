@@ -9,6 +9,22 @@ The project is designed to make the *lineage* of a recommendation as visible as 
 > [!IMPORTANT]
 > ForecastOS is currently a local development platform. It never changes an advertising-platform budget. Connector contracts, production identity, managed secrets, SMTP delivery, causal attribution, and automated anomaly detection require further production integration.
 
+## Hackathon scoring entry point
+
+The repository includes a standalone, offline prediction path for the AIgnition automated evaluator. It is separate from the full Docker application and is designed for the required clone → install → replace `data/` → run → score sequence.
+
+```bash
+python3 -m pip install -r requirements.txt
+./run.sh ./data ./pickle/model.pkl ./output/predictions.csv
+```
+
+- **Python:** 3.11 or newer. The committed artifact is a standard-library pickle and the runner has no third-party runtime dependencies or network calls.
+- **Input:** every `.csv` found in the supplied data directory; filenames are never hardcoded. Common marketing headers such as `Date`, `Campaign Name`, `Cost`, `Conversion Value`, `channel`, and `campaign group` are normalized automatically.
+- **Model:** the pre-trained [`pickle/model.pkl`](pickle/model.pkl) loads during inference only; `run.sh` never retrains it.
+- **Output:** a fresh CSV at the requested output path with row-level revenue and ROAS p05/p50/p95 forecasts plus channel/campaign identifiers.
+
+Read [SUBMISSION.md](SUBMISSION.md) for the automated-scoring checklist, exact output columns, and clean-clone verification command. The accompanying [technical brief](docs/HACKATHON_TECHNICAL_BRIEF.md) and [demo workflow](docs/HACKATHON_DEMO_WORKFLOW.md) cover the remaining hackathon deliverables.
+
 ## Contents
 
 - [What it does](#what-it-does)

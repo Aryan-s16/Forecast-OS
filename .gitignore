@@ -47,6 +47,7 @@ backend/.pytest_cache/
 backend/test_forecastos.db
 backend/data/
 data/uploads/
+/output/
 backend/__pycache__/
 **/__pycache__/
 *.pyc

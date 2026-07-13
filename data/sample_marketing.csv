@@ -1,0 +1,13 @@
+date,channel,campaign,campaign_group,spend,impressions,clicks,conversions,revenue,currency,timezone
+2026-05-01,google_ads,Search Core,paid_search,1090.00,2840,119,37.20,2185.00,USD,UTC
+2026-05-01,meta_ads,Social Prospecting,paid_social,805.00,2110,89,24.10,1664.00,USD,UTC
+2026-05-02,google_ads,Search Core,paid_search,1125.00,2900,122,38.00,2230.00,USD,UTC
+2026-05-02,meta_ads,Social Prospecting,paid_social,790.00,2080,87,23.40,1610.00,USD,UTC
+2026-05-03,google_ads,Search Core,paid_search,1080.00,2810,117,36.80,2168.00,USD,UTC
+2026-05-03,meta_ads,Social Prospecting,paid_social,822.00,2150,91,24.80,1695.00,USD,UTC
+2026-05-04,google_ads,Search Core,paid_search,1150.00,2960,124,39.10,2290.00,USD,UTC
+2026-05-04,meta_ads,Social Prospecting,paid_social,835.00,2190,93,25.20,1730.00,USD,UTC
+2026-05-05,google_ads,Search Core,paid_search,1110.00,2885,120,37.70,2215.00,USD,UTC
+2026-05-05,meta_ads,Social Prospecting,paid_social,810.00,2125,90,24.50,1675.00,USD,UTC
+2026-05-06,google_ads,Search Core,paid_search,1170.00,3010,126,39.90,2345.00,USD,UTC
+2026-05-06,meta_ads,Social Prospecting,paid_social,850.00,2220,95,25.90,1768.00,USD,UTC

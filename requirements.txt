@@ -1,0 +1,2 @@
+# ForecastOS hackathon prediction adapter
+# Python 3.11+ standard library only; no third-party packages are required at runtime.

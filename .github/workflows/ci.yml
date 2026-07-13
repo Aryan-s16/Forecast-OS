@@ -24,3 +24,13 @@ jobs:
       - run: python -m pip install --upgrade pip
       - run: pip install -r backend/requirements-dev.txt
       - run: pytest -q backend/tests
+  hackathon-submission:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: python -m pip install -r requirements.txt
+      - run: test -x run.sh
+      - run: ./run.sh ./data ./pickle/model.pkl ./output/predictions.csv
+      - run: python -c "import csv; rows = list(csv.DictReader(open('output/predictions.csv', newline=''))); assert rows and {'predicted_revenue', 'revenue_p05', 'revenue_p95', 'predicted_roas', 'roas_p05', 'roas_p95'} <= set(rows[0])"
