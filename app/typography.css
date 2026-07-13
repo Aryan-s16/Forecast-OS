@@ -1,0 +1,30 @@
+/* A comfortable reading scale for the dense operational interface. */
+body { font-size:15px; }
+
+.workspace-switch,.crumbs,.nav-item { font-size:14px; }
+.nav-label,.nav-item kbd,.pill-count,.usage>div:first-child { font-size:11px; }
+.profile div,.profile small { font-size:11px; }
+.date-button,.board-button { font-size:12px; }
+.hero-row h1,.page-heading h1 { font-size:32px; }
+.subhead { font-size:14px; line-height:1.5; }
+.eyebrow,.panel-kicker { font-size:11px; }
+
+.panel-heading h2 { font-size:17px; }
+.panel :is(p, small),.kpi-card p { font-size:11px; line-height:1.5; }
+.panel :is(button, input, select, textarea),.kpi-card button { font-size:12px; }
+.panel :is(label, .chart-legend, .model-chip, .live-label),.kpi-top { font-size:11px; }
+.panel :is(.text-button, .upload-label, .primary-wide),.sources-strip :is(b, small) { font-size:12px; }
+.panel :is(.status-badge, .confidence-tag, .live-label),.kpi-card .spark { font-size:10px; }
+.panel :is(.chart-y, .chart-x, .forecast-divider span) { font-size:9px; }
+.panel :is(.priority b, .copilot b, .risk-item b, .board-grid b, .channel-head, .simulator label) { font-size:12px; }
+.panel :is(.priority small, .copilot small, .risk-item small, .channel small, .sim-result span, .board-grid span) { font-size:10px; }
+.panel :is(.prediction-note p, .risk-caption, .health-score p) { font-size:11px; }
+.panel :is(.forecast-stat span, .forecast-stat small, .allocation-total span) { font-size:11px; }
+.panel :is(.enterprise-status b, .enterprise-monitoring b, .enterprise-list b, .enterprise-secret b) { font-size:11px; }
+.panel :is(.enterprise-status small, .enterprise-monitoring small, .enterprise-list small, .enterprise-secret small, .enterprise-secret code) { font-size:10px; }
+.enterprise-form label span { font-size:10px; }
+.enterprise-form input,.enterprise-form select { font-size:12px; }
+
+@media(max-width:760px) {
+  .hero-row h1,.page-heading h1 { font-size:28px; }
+}

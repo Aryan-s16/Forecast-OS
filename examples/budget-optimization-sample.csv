@@ -1,0 +1,211 @@
+date,channel,campaign,campaign group,spend,impressions,clicks,conversions,revenue,currency,timezone
+2026-04-01,google_ads,Search Core,paid_search,1063.00,2784,116,36.76,2128.00,USD,UTC
+2026-04-01,meta_ads,Social Prospecting,paid_social,783.00,2064,86,23.32,1628.90,USD,UTC
+2026-04-01,google_ads,Remarketing,retargeting,503.00,1320,55,14.63,969.78,USD,UTC
+2026-04-02,google_ads,Search Core,paid_search,920.00,2424,101,34.35,1942.68,USD,UTC
+2026-04-02,meta_ads,Social Prospecting,paid_social,640.00,1680,70,21.17,1434.12,USD,UTC
+2026-04-02,google_ads,Remarketing,retargeting,360.00,936,39,12.76,781.48,USD,UTC
+2026-04-03,google_ads,Search Core,paid_search,957.00,2520,105,35.24,2012.76,USD,UTC
+2026-04-03,meta_ads,Social Prospecting,paid_social,677.00,1776,74,22.01,1507.58,USD,UTC
+2026-04-03,google_ads,Remarketing,retargeting,397.00,1032,43,13.57,854.72,USD,UTC
+2026-04-04,google_ads,Search Core,paid_search,994.00,2616,109,36.11,2081.42,USD,UTC
+2026-04-04,meta_ads,Social Prospecting,paid_social,714.00,1872,78,22.80,1578.96,USD,UTC
+2026-04-04,google_ads,Remarketing,retargeting,434.00,1128,47,14.30,924.80,USD,UTC
+2026-04-05,google_ads,Search Core,paid_search,1031.00,2712,113,36.94,2148.72,USD,UTC
+2026-04-05,meta_ads,Social Prospecting,paid_social,751.00,1968,82,23.57,1648.32,USD,UTC
+2026-04-05,google_ads,Remarketing,retargeting,471.00,1224,51,14.98,991.88,USD,UTC
+2026-04-06,google_ads,Search Core,paid_search,1068.00,2808,117,36.84,2214.67,USD,UTC
+2026-04-06,meta_ads,Social Prospecting,paid_social,788.00,2064,86,23.39,1715.74,USD,UTC
+2026-04-06,google_ads,Remarketing,retargeting,508.00,1320,55,14.69,1056.14,USD,UTC
+2026-04-07,google_ads,Search Core,paid_search,925.00,2424,101,34.45,2030.07,USD,UTC
+2026-04-07,meta_ads,Social Prospecting,paid_social,645.00,1680,70,21.26,1522.01,USD,UTC
+2026-04-07,google_ads,Remarketing,retargeting,365.00,960,40,12.85,869.40,USD,UTC
+2026-04-08,google_ads,Search Core,paid_search,962.00,2520,105,35.34,1987.96,USD,UTC
+2026-04-08,meta_ads,Social Prospecting,paid_social,682.00,1800,75,22.09,1483.19,USD,UTC
+2026-04-08,google_ads,Remarketing,retargeting,402.00,1056,44,13.65,830.21,USD,UTC
+2026-04-09,google_ads,Search Core,paid_search,999.00,2616,109,36.20,2056.43,USD,UTC
+2026-04-09,meta_ads,Social Prospecting,paid_social,719.00,1896,79,22.89,1554.28,USD,UTC
+2026-04-09,google_ads,Remarketing,retargeting,439.00,1152,48,14.37,899.87,USD,UTC
+2026-04-10,google_ads,Search Core,paid_search,1036.00,2712,113,37.03,2123.54,USD,UTC
+2026-04-10,meta_ads,Social Prospecting,paid_social,756.00,1992,83,23.64,1623.38,USD,UTC
+2026-04-10,google_ads,Remarketing,retargeting,476.00,1248,52,15.04,966.56,USD,UTC
+2026-04-11,google_ads,Search Core,paid_search,1073.00,2832,118,36.92,2189.32,USD,UTC
+2026-04-11,meta_ads,Social Prospecting,paid_social,793.00,2088,87,23.47,1690.54,USD,UTC
+2026-04-11,google_ads,Remarketing,retargeting,513.00,1344,56,14.74,1030.45,USD,UTC
+2026-04-12,google_ads,Search Core,paid_search,930.00,2448,102,34.54,2005.44,USD,UTC
+2026-04-12,meta_ads,Social Prospecting,paid_social,650.00,1704,71,21.35,1497.86,USD,UTC
+2026-04-12,google_ads,Remarketing,retargeting,370.00,960,40,12.94,845.27,USD,UTC
+2026-04-13,google_ads,Search Core,paid_search,967.00,2544,106,35.43,2075.13,USD,UTC
+2026-04-13,meta_ads,Social Prospecting,paid_social,687.00,1800,75,22.18,1570.75,USD,UTC
+2026-04-13,google_ads,Remarketing,retargeting,407.00,1056,44,13.72,917.64,USD,UTC
+2026-04-14,google_ads,Search Core,paid_search,1004.00,2640,110,36.29,2143.42,USD,UTC
+2026-04-14,meta_ads,Social Prospecting,paid_social,724.00,1896,79,22.97,1641.57,USD,UTC
+2026-04-14,google_ads,Remarketing,retargeting,444.00,1152,48,14.44,986.89,USD,UTC
+2026-04-15,google_ads,Search Core,paid_search,1041.00,2736,114,37.11,2098.35,USD,UTC
+2026-04-15,meta_ads,Social Prospecting,paid_social,761.00,1992,83,23.72,1598.40,USD,UTC
+2026-04-15,google_ads,Remarketing,retargeting,481.00,1248,52,15.10,941.19,USD,UTC
+2026-04-16,google_ads,Search Core,paid_search,1078.00,2832,118,37.01,2163.95,USD,UTC
+2026-04-16,meta_ads,Social Prospecting,paid_social,798.00,2088,87,23.54,1665.31,USD,UTC
+2026-04-16,google_ads,Remarketing,retargeting,518.00,1344,56,14.80,1004.72,USD,UTC
+2026-04-17,google_ads,Search Core,paid_search,935.00,2448,102,34.64,1980.77,USD,UTC
+2026-04-17,meta_ads,Social Prospecting,paid_social,655.00,1728,72,21.44,1473.67,USD,UTC
+2026-04-17,google_ads,Remarketing,retargeting,375.00,984,41,13.02,821.08,USD,UTC
+2026-04-18,google_ads,Search Core,paid_search,972.00,2544,106,35.52,2050.28,USD,UTC
+2026-04-18,meta_ads,Social Prospecting,paid_social,692.00,1824,76,22.26,1546.28,USD,UTC
+2026-04-18,google_ads,Remarketing,retargeting,412.00,1080,45,13.80,893.01,USD,UTC
+2026-04-19,google_ads,Search Core,paid_search,1009.00,2640,110,36.38,2118.38,USD,UTC
+2026-04-19,meta_ads,Social Prospecting,paid_social,729.00,1920,80,23.05,1616.83,USD,UTC
+2026-04-19,google_ads,Remarketing,retargeting,449.00,1176,49,14.51,961.86,USD,UTC
+2026-04-20,google_ads,Search Core,paid_search,1046.00,2760,115,37.20,2185.13,USD,UTC
+2026-04-20,meta_ads,Social Prospecting,paid_social,766.00,2016,84,23.79,1685.39,USD,UTC
+2026-04-20,google_ads,Remarketing,retargeting,486.00,1272,53,15.16,1027.78,USD,UTC
+2026-04-21,google_ads,Search Core,paid_search,1083.00,2856,119,37.09,2250.55,USD,UTC
+2026-04-21,meta_ads,Social Prospecting,paid_social,803.00,2112,88,23.61,1752.05,USD,UTC
+2026-04-21,google_ads,Remarketing,retargeting,523.00,1368,57,14.85,1090.93,USD,UTC
+2026-04-22,google_ads,Search Core,paid_search,940.00,2472,103,34.74,1956.09,USD,UTC
+2026-04-22,meta_ads,Social Prospecting,paid_social,660.00,1728,72,21.53,1449.45,USD,UTC
+2026-04-22,google_ads,Remarketing,retargeting,380.00,984,41,13.11,796.82,USD,UTC
+2026-04-23,google_ads,Search Core,paid_search,977.00,2568,107,35.62,2025.40,USD,UTC
+2026-04-23,meta_ads,Social Prospecting,paid_social,697.00,1824,76,22.35,1521.77,USD,UTC
+2026-04-23,google_ads,Remarketing,retargeting,417.00,1080,45,13.88,868.33,USD,UTC
+2026-04-24,google_ads,Search Core,paid_search,1014.00,2664,111,36.46,2093.32,USD,UTC
+2026-04-24,meta_ads,Social Prospecting,paid_social,734.00,1920,80,23.12,1592.04,USD,UTC
+2026-04-24,google_ads,Remarketing,retargeting,454.00,1176,49,14.58,936.77,USD,UTC
+2026-04-25,google_ads,Search Core,paid_search,1051.00,2760,115,37.28,2159.88,USD,UTC
+2026-04-25,meta_ads,Social Prospecting,paid_social,771.00,2016,84,23.87,1660.35,USD,UTC
+2026-04-25,google_ads,Remarketing,retargeting,491.00,1296,54,15.22,1002.31,USD,UTC
+2026-04-26,google_ads,Search Core,paid_search,1088.00,2856,119,37.17,2225.13,USD,UTC
+2026-04-26,meta_ads,Social Prospecting,paid_social,808.00,2112,88,23.68,1726.75,USD,UTC
+2026-04-26,google_ads,Remarketing,retargeting,528.00,1392,58,14.90,1065.10,USD,UTC
+2026-04-27,google_ads,Search Core,paid_search,945.00,2472,103,34.84,2043.37,USD,UTC
+2026-04-27,meta_ads,Social Prospecting,paid_social,665.00,1752,73,21.62,1537.18,USD,UTC
+2026-04-27,google_ads,Remarketing,retargeting,385.00,1008,42,13.19,884.51,USD,UTC
+2026-04-28,google_ads,Search Core,paid_search,982.00,2592,108,35.71,2112.49,USD,UTC
+2026-04-28,meta_ads,Social Prospecting,paid_social,702.00,1848,77,22.43,1609.22,USD,UTC
+2026-04-28,google_ads,Remarketing,retargeting,422.00,1104,46,13.95,955.59,USD,UTC
+2026-04-29,google_ads,Search Core,paid_search,1019.00,2688,112,36.55,2068.23,USD,UTC
+2026-04-29,meta_ads,Social Prospecting,paid_social,739.00,1944,81,23.20,1567.23,USD,UTC
+2026-04-29,google_ads,Remarketing,retargeting,459.00,1200,50,14.64,911.63,USD,UTC
+2026-04-30,google_ads,Search Core,paid_search,1056.00,2784,116,37.36,2134.61,USD,UTC
+2026-04-30,meta_ads,Social Prospecting,paid_social,776.00,2040,85,23.94,1635.27,USD,UTC
+2026-04-30,google_ads,Remarketing,retargeting,496.00,1296,54,15.27,976.79,USD,UTC
+2026-05-01,google_ads,Search Core,paid_search,1093.00,2880,120,37.25,2199.69,USD,UTC
+2026-05-01,meta_ads,Social Prospecting,paid_social,813.00,2136,89,23.75,1701.42,USD,UTC
+2026-05-01,google_ads,Remarketing,retargeting,533.00,1392,58,14.95,1039.22,USD,UTC
+2026-05-02,google_ads,Search Core,paid_search,950.00,2496,104,34.93,2018.64,USD,UTC
+2026-05-02,meta_ads,Social Prospecting,paid_social,670.00,1752,73,21.70,1512.87,USD,UTC
+2026-05-02,google_ads,Remarketing,retargeting,390.00,1008,42,13.27,860.14,USD,UTC
+2026-05-03,google_ads,Search Core,paid_search,987.00,2592,108,35.80,2087.57,USD,UTC
+2026-05-03,meta_ads,Social Prospecting,paid_social,707.00,1848,77,22.51,1584.64,USD,UTC
+2026-05-03,google_ads,Remarketing,retargeting,427.00,1104,46,14.02,930.80,USD,UTC
+2026-05-04,google_ads,Search Core,paid_search,1024.00,2688,112,36.64,2155.12,USD,UTC
+2026-05-04,meta_ads,Social Prospecting,paid_social,744.00,1944,81,23.28,1654.37,USD,UTC
+2026-05-04,google_ads,Remarketing,retargeting,464.00,1224,51,14.71,998.44,USD,UTC
+2026-05-05,google_ads,Search Core,paid_search,1061.00,2784,116,37.45,2221.32,USD,UTC
+2026-05-05,meta_ads,Social Prospecting,paid_social,781.00,2040,85,24.01,1722.16,USD,UTC
+2026-05-05,google_ads,Remarketing,retargeting,501.00,1320,55,15.33,1063.22,USD,UTC
+2026-05-06,google_ads,Search Core,paid_search,1098.00,2880,120,37.33,2174.22,USD,UTC
+2026-05-06,meta_ads,Social Prospecting,paid_social,818.00,2136,89,23.81,1676.06,USD,UTC
+2026-05-06,google_ads,Remarketing,retargeting,538.00,1416,59,15.00,1013.30,USD,UTC
+2026-05-07,google_ads,Search Core,paid_search,955.00,2520,105,35.03,1993.87,USD,UTC
+2026-05-07,meta_ads,Social Prospecting,paid_social,675.00,1776,74,21.79,1488.53,USD,UTC
+2026-05-07,google_ads,Remarketing,retargeting,395.00,1032,43,13.36,835.71,USD,UTC
+2026-05-08,google_ads,Search Core,paid_search,992.00,2616,109,35.89,2062.61,USD,UTC
+2026-05-08,meta_ads,Social Prospecting,paid_social,712.00,1872,78,22.59,1560.01,USD,UTC
+2026-05-08,google_ads,Remarketing,retargeting,432.00,1128,47,14.10,905.95,USD,UTC
+2026-05-09,google_ads,Search Core,paid_search,1029.00,2712,113,36.72,2129.98,USD,UTC
+2026-05-09,meta_ads,Social Prospecting,paid_social,749.00,1968,82,23.36,1629.48,USD,UTC
+2026-05-09,google_ads,Remarketing,retargeting,469.00,1224,51,14.77,973.19,USD,UTC
+2026-05-10,google_ads,Search Core,paid_search,1066.00,2808,117,37.53,2196.00,USD,UTC
+2026-05-10,meta_ads,Social Prospecting,paid_social,786.00,2064,86,24.09,1697.01,USD,UTC
+2026-05-10,google_ads,Remarketing,retargeting,506.00,1320,55,15.39,1037.60,USD,UTC
+2026-05-11,google_ads,Search Core,paid_search,923.00,2424,101,34.23,2011.12,USD,UTC
+2026-05-11,meta_ads,Social Prospecting,paid_social,643.00,1680,70,21.04,1502.86,USD,UTC
+2026-05-11,google_ads,Remarketing,retargeting,363.00,936,39,12.63,850.24,USD,UTC
+2026-05-12,google_ads,Search Core,paid_search,960.00,2520,105,35.12,2081.08,USD,UTC
+2026-05-12,meta_ads,Social Prospecting,paid_social,680.00,1776,74,21.88,1576.15,USD,UTC
+2026-05-12,google_ads,Remarketing,retargeting,400.00,1056,44,13.44,923.22,USD,UTC
+2026-05-13,google_ads,Search Core,paid_search,997.00,2616,109,35.98,2037.63,USD,UTC
+2026-05-13,meta_ads,Social Prospecting,paid_social,717.00,1872,78,22.67,1535.36,USD,UTC
+2026-05-13,google_ads,Remarketing,retargeting,437.00,1152,48,14.17,881.05,USD,UTC
+2026-05-14,google_ads,Search Core,paid_search,1034.00,2712,113,36.81,2104.82,USD,UTC
+2026-05-14,meta_ads,Social Prospecting,paid_social,754.00,1968,82,23.43,1604.56,USD,UTC
+2026-05-14,google_ads,Remarketing,retargeting,474.00,1248,52,14.83,947.90,USD,UTC
+2026-05-15,google_ads,Search Core,paid_search,1071.00,2808,117,37.61,2170.66,USD,UTC
+2026-05-15,meta_ads,Social Prospecting,paid_social,791.00,2088,87,24.16,1671.83,USD,UTC
+2026-05-15,google_ads,Remarketing,retargeting,511.00,1344,56,15.44,1011.93,USD,UTC
+2026-05-16,google_ads,Search Core,paid_search,928.00,2448,102,34.33,1986.49,USD,UTC
+2026-05-16,meta_ads,Social Prospecting,paid_social,648.00,1704,71,21.13,1478.73,USD,UTC
+2026-05-16,google_ads,Remarketing,retargeting,368.00,960,40,12.72,826.13,USD,UTC
+2026-05-17,google_ads,Search Core,paid_search,965.00,2544,106,35.21,2056.26,USD,UTC
+2026-05-17,meta_ads,Social Prospecting,paid_social,685.00,1800,75,21.96,1551.73,USD,UTC
+2026-05-17,google_ads,Remarketing,retargeting,405.00,1056,44,13.51,898.67,USD,UTC
+2026-05-18,google_ads,Search Core,paid_search,1002.00,2640,110,36.07,2124.63,USD,UTC
+2026-05-18,meta_ads,Social Prospecting,paid_social,722.00,1896,79,22.75,1622.66,USD,UTC
+2026-05-18,google_ads,Remarketing,retargeting,442.00,1152,48,14.24,968.09,USD,UTC
+2026-05-19,google_ads,Search Core,paid_search,1039.00,2736,114,36.90,2191.63,USD,UTC
+2026-05-19,meta_ads,Social Prospecting,paid_social,759.00,1992,83,23.51,1691.60,USD,UTC
+2026-05-19,google_ads,Remarketing,retargeting,479.00,1248,52,14.89,1034.55,USD,UTC
+2026-05-20,google_ads,Search Core,paid_search,1076.00,2832,118,37.69,2145.30,USD,UTC
+2026-05-20,meta_ads,Social Prospecting,paid_social,796.00,2088,87,24.23,1646.61,USD,UTC
+2026-05-20,google_ads,Remarketing,retargeting,516.00,1344,56,15.50,986.22,USD,UTC
+2026-05-21,google_ads,Search Core,paid_search,933.00,2448,102,34.42,1961.84,USD,UTC
+2026-05-21,meta_ads,Social Prospecting,paid_social,653.00,1704,71,21.22,1454.55,USD,UTC
+2026-05-21,google_ads,Remarketing,retargeting,373.00,984,41,12.81,801.96,USD,UTC
+2026-05-22,google_ads,Search Core,paid_search,970.00,2544,106,35.31,2031.42,USD,UTC
+2026-05-22,meta_ads,Social Prospecting,paid_social,690.00,1800,75,22.05,1527.27,USD,UTC
+2026-05-22,google_ads,Remarketing,retargeting,410.00,1080,45,13.59,874.07,USD,UTC
+2026-05-23,google_ads,Search Core,paid_search,1007.00,2640,110,36.16,2099.60,USD,UTC
+2026-05-23,meta_ads,Social Prospecting,paid_social,727.00,1896,79,22.83,1597.93,USD,UTC
+2026-05-23,google_ads,Remarketing,retargeting,447.00,1176,49,14.30,943.08,USD,UTC
+2026-05-24,google_ads,Search Core,paid_search,1044.00,2736,114,36.98,2166.42,USD,UTC
+2026-05-24,meta_ads,Social Prospecting,paid_social,764.00,2016,84,23.58,1666.60,USD,UTC
+2026-05-24,google_ads,Remarketing,retargeting,484.00,1272,53,14.95,1009.15,USD,UTC
+2026-05-25,google_ads,Search Core,paid_search,1081.00,2832,118,37.77,2231.91,USD,UTC
+2026-05-25,meta_ads,Social Prospecting,paid_social,801.00,2112,88,24.30,1733.36,USD,UTC
+2026-05-25,google_ads,Remarketing,retargeting,521.00,1368,57,15.55,1072.45,USD,UTC
+2026-05-26,google_ads,Search Core,paid_search,938.00,2472,103,34.52,2049.17,USD,UTC
+2026-05-26,meta_ads,Social Prospecting,paid_social,658.00,1728,72,21.31,1542.34,USD,UTC
+2026-05-26,google_ads,Remarketing,retargeting,378.00,984,41,12.89,889.73,USD,UTC
+2026-05-27,google_ads,Search Core,paid_search,975.00,2568,107,35.40,2006.55,USD,UTC
+2026-05-27,meta_ads,Social Prospecting,paid_social,695.00,1824,76,22.13,1502.78,USD,UTC
+2026-05-27,google_ads,Remarketing,retargeting,415.00,1080,45,13.67,849.41,USD,UTC
+2026-05-28,google_ads,Search Core,paid_search,1012.00,2664,111,36.25,2074.55,USD,UTC
+2026-05-28,meta_ads,Social Prospecting,paid_social,732.00,1920,80,22.91,1573.16,USD,UTC
+2026-05-28,google_ads,Remarketing,retargeting,452.00,1176,49,14.37,918.01,USD,UTC
+2026-05-29,google_ads,Search Core,paid_search,1049.00,2760,115,37.07,2141.18,USD,UTC
+2026-05-29,meta_ads,Social Prospecting,paid_social,769.00,2016,84,23.66,1641.57,USD,UTC
+2026-05-29,google_ads,Remarketing,retargeting,489.00,1272,53,15.01,983.70,USD,UTC
+2026-05-30,google_ads,Search Core,paid_search,1086.00,2856,119,37.85,2206.50,USD,UTC
+2026-05-30,meta_ads,Social Prospecting,paid_social,806.00,2112,88,24.37,1708.08,USD,UTC
+2026-05-30,google_ads,Remarketing,retargeting,526.00,1368,57,15.60,1046.64,USD,UTC
+2026-05-31,google_ads,Search Core,paid_search,943.00,2472,103,34.62,2024.46,USD,UTC
+2026-05-31,meta_ads,Social Prospecting,paid_social,663.00,1728,72,21.40,1518.09,USD,UTC
+2026-05-31,google_ads,Remarketing,retargeting,383.00,1008,42,12.98,865.44,USD,UTC
+2026-06-01,google_ads,Search Core,paid_search,980.00,2568,107,35.49,2093.66,USD,UTC
+2026-06-01,meta_ads,Social Prospecting,paid_social,700.00,1848,77,22.22,1590.24,USD,UTC
+2026-06-01,google_ads,Remarketing,retargeting,420.00,1104,46,13.74,936.70,USD,UTC
+2026-06-02,google_ads,Search Core,paid_search,1017.00,2664,111,36.34,2161.47,USD,UTC
+2026-06-02,meta_ads,Social Prospecting,paid_social,737.00,1944,81,22.99,1660.36,USD,UTC
+2026-06-02,google_ads,Remarketing,retargeting,457.00,1200,50,14.44,1004.89,USD,UTC
+2026-06-03,google_ads,Search Core,paid_search,1054.00,2760,115,37.15,2115.92,USD,UTC
+2026-06-03,meta_ads,Social Prospecting,paid_social,774.00,2040,85,23.73,1616.51,USD,UTC
+2026-06-03,google_ads,Remarketing,retargeting,494.00,1296,54,15.07,958.20,USD,UTC
+2026-06-04,google_ads,Search Core,paid_search,1091.00,2880,120,37.93,2181.07,USD,UTC
+2026-06-04,meta_ads,Social Prospecting,paid_social,811.00,2136,89,24.44,1682.76,USD,UTC
+2026-06-04,google_ads,Remarketing,retargeting,531.00,1392,58,15.65,1020.78,USD,UTC
+2026-06-05,google_ads,Search Core,paid_search,948.00,2496,104,34.71,1999.73,USD,UTC
+2026-06-05,meta_ads,Social Prospecting,paid_social,668.00,1752,73,21.49,1493.80,USD,UTC
+2026-06-05,google_ads,Remarketing,retargeting,388.00,1008,42,13.06,841.09,USD,UTC
+2026-06-06,google_ads,Search Core,paid_search,985.00,2592,108,35.58,2068.74,USD,UTC
+2026-06-06,meta_ads,Social Prospecting,paid_social,705.00,1848,77,22.30,1565.67,USD,UTC
+2026-06-06,google_ads,Remarketing,retargeting,425.00,1104,46,13.81,911.92,USD,UTC
+2026-06-07,google_ads,Search Core,paid_search,1022.00,2688,112,36.42,2136.36,USD,UTC
+2026-06-07,meta_ads,Social Prospecting,paid_social,742.00,1944,81,23.07,1635.52,USD,UTC
+2026-06-07,google_ads,Remarketing,retargeting,462.00,1200,50,14.50,979.72,USD,UTC
+2026-06-08,google_ads,Search Core,paid_search,1059.00,2784,116,37.23,2202.64,USD,UTC
+2026-06-08,meta_ads,Social Prospecting,paid_social,779.00,2040,85,23.80,1703.41,USD,UTC
+2026-06-08,google_ads,Remarketing,retargeting,499.00,1296,54,15.13,1044.65,USD,UTC
+2026-06-09,google_ads,Search Core,paid_search,1096.00,2880,120,38.01,2267.61,USD,UTC
+2026-06-09,meta_ads,Social Prospecting,paid_social,816.00,2136,89,24.51,1769.41,USD,UTC
+2026-06-09,google_ads,Remarketing,retargeting,536.00,1392,58,15.70,1106.87,USD,UTC
